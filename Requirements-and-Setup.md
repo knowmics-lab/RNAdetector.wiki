@@ -23,8 +23,8 @@ This page details the setup procedure on the major platforms.
 ## Installation on Linux
 - First install **Docker** in your computer by following the procedure for your linux distribution.
 - Add your user account to the _docker_ group. In most distribution you can get your username with the `whoami` command, and add it to the docker group using the following command:
-```
-sudo usermod -aG docker YOUR_USER_NAME
+```console
+foo@bar:~$ sudo usermod -aG docker YOUR_USER_NAME
 ```
 - After adding your user account to _docker_ group, you will need to log out and log in to activate the changes.
 - Download the ***RNAdetector*** package most suited for your distribution from our [website](https://rnadetector.atlas.dmi.unict.it/).
