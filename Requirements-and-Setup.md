@@ -3,9 +3,15 @@
 This page details the setup procedure on the major platforms.
 
 ## System Requirements
+### Minimum System Requirements
+- **Processor**: 6 cores processor
+- **RAM**: 16GB
+- **Hard drive**: 1Tb (space is required to store the analysis of multiple samples)
+- **Internet Connection**: internet connection is needed only for the setup process and the download of genome/transcriptome packages. After the installation has been completed no connection is required.
+### Recommended System Requirements
 - **Processor**: 8 cores processor or greater
 - **RAM**: 32GB or more
-- **Hard drive**: 2Tb or more
+- **Hard drive**: 2Tb or more (space is required to store the analysis of multiple samples)
 - **Internet Connection**: internet connection is needed only for the setup process and the download of genome/transcriptome packages. After the installation has been completed no connection is required.
 
 ## Installation on Windows Professional
