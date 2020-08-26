@@ -39,9 +39,9 @@ To start the analysis, click **Run Analysis** on the dashboard and then **SmallR
 
 <img src="screen/smallRNAseq_7.png" width="600" hight="400" hspace="100">
 
-4. **Upload file**. Here users can add samples to the analysis and upload their files. It is possible to upload samples or by clicking ***add sample*** icon or by drag-and-drop from your local folder. For each sample, users will be also able to input a custom *Sample Code*. If users are uploading multiple samples for a batch analysis, they can also upload a sample description file (in TSV format) that can be used for the differential expression analysis. Once the samples have been uploaded, click on the **Start Analysis** button to start the analysis.
-
+4. **Upload file**. Here users can add samples to the analysis and upload their files. It is possible to upload samples or by clicking ***add sample*** icon or by drag-and-drop from your local folder. For each sample, users will be also able to input a custom *Sample Code*. If users are uploading multiple samples for a batch analysis, they can also upload a sample description file (in TSV format) that can be used for the differential expression analysis (an example of a sample description file is shown in the figure below).
 <img src="screen/sample_info.png" width="600" hight="400" hspace="100">
+Once the samples have been uploaded, click on the **Start Analysis** button to start the analysis.
 <img src="screen/smallRNAseq_9.png" width="600" hight="400" hspace="100">
 
 ## RNA-Seq analysis
