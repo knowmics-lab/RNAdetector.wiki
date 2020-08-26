@@ -15,7 +15,7 @@ Once one of the abovementioned analysis is performed, it is possible to execute 
 ### Add reference sequences
 Before proceeding with the analysis, users have to download reference indexed genomes and transcriptomes available in our remote repository or upload additional ones from users' computers by using the **Reference Sequences** section available from our dashboard and following step-by-step the indication showed on the user interface. To download reference indexed genomes and\or transcriptomes from our remote repository click on the icon ***Install from repository*** that appears after few seconds in the upper right section of the user interface.
 
-<img src="screen/refSeq_1.png" width="600" hight="400" hspace="80">
+<img src="screen/refSeq_1.png" width="600" hight="400" hspace="100">
 <img src="screen/refSeq_2.png" width="600" hight="400">
 <img src="screen/refSeq_3.png" width="600" hight="400">
 
