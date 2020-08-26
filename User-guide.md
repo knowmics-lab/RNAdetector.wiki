@@ -1,3 +1,5 @@
+<img src="screen/RNAdetector_logo.png" width="250" hight="150">
+
 # RNAdetector user guide
 RNAdetector allows users to perform several RNA-Seq data analysis by using our intuitive GUI. Users can select from the dashboard:
 
