@@ -1,4 +1,4 @@
-<img src="logo/RNAdetector_logo.png" width="300" hight="200">
+<img src="screen/RNAdetector_logo.png" width="250" hight="150">
 
 ***RNAdetector*** is a user-friendly software for the analysis of RNA-Seq data.
 
