@@ -15,8 +15,6 @@ Before proceeding with the analysis, users have to download reference indexed ge
 
 <img src="screen/refSeq_1.png" width="600" hight="400"><img src="screen/refSeq_2.png" width="600" hight="400"><img src="screen/refSeq_3.png" width="600" hight="400">
 
-![refSeq_1](https://github.com/alessandrolaferlita/RNAdetector/tree/master/screen/refSeq_1.png)
-
 Additionally, *GTF* or *BED* genome annotation files can also be uploaded from the **Annotations** section of our dashboard.
 
 Here follow a description of how to perform each of the above-mentioned analysis. 
