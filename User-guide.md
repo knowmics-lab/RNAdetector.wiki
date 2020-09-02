@@ -14,7 +14,7 @@ Once one of the abovementioned analysis is performed, it is possible to execute 
 
 ## Add reference genomes \ transcriptomes and annotation files
 ## Download reference genomes and\or transcriptomes with their relative annotation files from the remote repository
-Before proceeding with the analysis, users have to download reference indexed genomes and transcriptomes available in our remote repository or upload additional ones from users' computers by using the **Reference Sequences** section available from our dashboard and following step-by-step the indication showed on the user interface (read the next paragraph). To download reference indexed genomes and\or transcriptomes from our remote repository click on the icon ***Install from repository*** that appears after few seconds in the upper right section of the user interface.
+Before proceeding with the analysis, users have to download reference indexed genomes and transcriptomes available in our remote repository or upload additional ones from users' computers by using the **Reference Sequences** section available from our dashboard and following step-by-step the indication showed on the user interface (read the next paragraph). To download reference indexed genomes and\or transcriptomes from our remote repository click on the icon ***Install from repository*** that appears after few seconds in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
 
 <img src="screen/refSeq_1.png" width="600" hight="400" hspace="120">
 <img src="screen/refSeq_2.png" width="600" hight="400" hspace="120">
@@ -23,11 +23,10 @@ Before proceeding with the analysis, users have to download reference indexed ge
 ## Upload additional reference genomes \ transcriptomes
 
 ## Upload additional annotation files
-Additionally, *GTF* or *BED* genome annotation files can also be uploaded from the **Annotations** section of our dashboard by clicking the icon ***Add*** in the upper right section of the user interface.
+Additionally, *GTF* or *BED* genome annotation files can also be uploaded from the **Annotations** section of our dashboard by clicking the icon ***Add*** in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
 
 <img src="screen/annotations.png" width="600" hight="400" hspace="120">
 
-Here follow a description of how to perform each of the above-mentioned analysis. 
 
 ## Small RNA-Seq analysis
 To start the analysis, click **Run Analysis** on the dashboard and then **SmallRNA-seq Analysis**. After that, follow the indications step-by-step described on the user interface to set and start the analysis. Four steps are required
