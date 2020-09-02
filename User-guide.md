@@ -22,6 +22,10 @@ Before proceeding with the analysis, users have to download reference indexed ge
 
 ## Upload additional reference genomes \ transcriptomes
 
+<img src="screen/add_ref_1.png" width="600" hight="400" hspace="120">
+<img src="screen/add_ref_2.png" width="600" hight="400" hspace="120">
+<img src="screen/add_ref_3.png" width="600" hight="400" hspace="120">
+
 ## Upload additional annotation files
 Additionally, *GTF* or *BED* genome annotation files can also be uploaded from the **Annotations** section of our dashboard by clicking the icon ***Add*** in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
 
