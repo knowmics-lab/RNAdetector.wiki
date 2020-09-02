@@ -13,16 +13,16 @@ Once one of the abovementioned analysis is performed, it is possible to execute 
 - **Pathway analysis** to execute a  miRNA-sensitive topological pathway analysis on the results obtained by the differential expression analysis. However, only the differentially expressed ***mRNAs*** and ***miRNAs*** can be analyzed.
 
 ## Add reference genomes \ transcriptomes and annotation files
-## Download reference genomes and\or transcriptomes with their relative annotation files from the remote repository
+### Download reference genomes and\or transcriptomes with their relative annotation files from the remote repository
 Before proceeding with the analysis, users have to download reference indexed genomes and transcriptomes available in our remote repository or upload additional ones from users' computers by using the **Reference Sequences** section available from our dashboard and following step-by-step the indication showed on the user interface (read the next paragraph). To download reference indexed genomes and\or transcriptomes from our remote repository click on the icon ***Install from repository*** that appears after few seconds in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
 
 <img src="screen/refSeq_1.png" width="600" hight="400" hspace="120">
 <img src="screen/refSeq_2.png" width="600" hight="400" hspace="120">
 <img src="screen/refSeq_3.png" width="600" hight="400" hspace="120">
 
-## Upload additional reference genomes \ transcriptomes
+### Upload additional reference genomes \ transcriptomes
 If users want to analyze additional species, they can do it by uploading their genomes \ transcriptomes in FASTA format. Additional FASTA genomes \ transcriptome can be uploaded from the **Reference Sequences** section of our dashboard by clicking the icon ***Add*** in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
-1. **Choose name**. Write the name of the reference organism. It must contain only letters, numbers, and dashes.
+1. **Choose a name**. Write the name of the reference organism. It must contain only letters, numbers, and dashes.
 
 <img src="screen/add_ref_1.png" width="600" hight="400" hspace="120">
 
@@ -30,15 +30,26 @@ If users want to analyze additional species, they can do it by uploading their g
 
 <img src="screen/add_ref_2.png" width="600" hight="400" hspace="120">
 
-3. **Select a file**. Upload the genome \ transcriptome sequence in FASTA format and click ***Save*** to start the upload and indexing process.
+3. **Select a file**. Upload the genome \ transcriptome sequence in FASTA format and click ***Save*** to start the upload and index process.
 
 <img src="screen/add_ref_3.png" width="600" hight="400" hspace="120">
 
-## Upload additional annotation files
-Additionally, *GTF* or *BED* genome annotation files can also be uploaded from the **Annotations** section of our dashboard by clicking the icon ***Add*** in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
+### Upload additional annotation files
+If users want to analyze additional ncRNAs classes or mRNAs of additional species (read the previous paragraph to see how to analyze additional species), they can do it by uploading their genomic coordinates in GTF or BED format. Additional *GTF* or *BED* genome annotation files can be uploaded from the **Annotations** section of our dashboard by clicking the icon ***Add*** in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
 
 <img src="screen/annotations.png" width="600" hight="400" hspace="120">
 
+1. **Choose a name**. Write a name for the new annotation file. It must contain only letters, numbers, and dashes.
+
+<img src="screen/add_ann_1.png" width="600" hight="400" hspace="120">
+
+2. **Select a type**. Select the type of the annotation file (GTF or BED).
+
+<img src="screen/add_ann_2.png" width="600" hight="400" hspace="120">
+
+3. **Select a file**. Upload the annotation file and click ***Save*** to start the upload process.
+
+<img src="screen/add_ann_3.png" width="600" hight="400" hspace="120">
 
 ## Small RNA-Seq analysis
 To start the analysis, click **Run Analysis** on the dashboard and then **SmallRNA-seq Analysis**. After that, follow the indications step-by-step described on the user interface to set and start the analysis. Four steps are required
