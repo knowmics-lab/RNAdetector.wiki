@@ -8,4 +8,4 @@
     * [Sample group](./Sample-group)
     * [Differential expression analysis](./Differential-expression-analysis)
     * [Pathway analysis](./Pathway-analysis)
-    * [Final results](./Final-results
+    * [Final results](./Final-results)
