@@ -1,4 +1,4 @@
-<img src="screen/RNAdetector_logo.png" width="250" hight="150">
+<img src="screen/logoRNAdetectorBlack.png" width="300" hight="200">
 
 ***RNAdetector*** is a cross-platform application backed by a customized docker image to minimize the dependencies.
 
