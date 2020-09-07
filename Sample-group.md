@@ -8,7 +8,7 @@ However, **if users want to analyze only a subgroup of a previously created samp
 
 <img src="screen/sampleGroup_1.png" width="600" hight="400" hspace="120">
 
-2. **Select analysis**. Here users can choose which samples will be included in this new sample group. It is possible to add not only a single sample but also other previously created sample groups and merge them in a new single sample group. If you select another sample group, all its samples and annotations will be included (annotations are ignored if *De Nove Annotation* was selected in the previous step). Click **Next** to proceed with the next step.
+2. **Select analysis**. Here users can choose which samples will be included in this new sample group. It is possible to add not only one or more samples but also other previously created sample groups and merge them in a new final sample group. If you select previously generated sample groups to be merged, all their samples and annotations will be included in the final sample group (annotations are ignored if *De Nove Annotation* was selected in the previous step). Click **Next** to proceed with the next step.
 
 <img src="screen/sampleGroup_2.png" width="600" hight="400" hspace="120">
 
