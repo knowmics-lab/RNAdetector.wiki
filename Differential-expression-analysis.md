@@ -2,7 +2,7 @@
 
 ## Differential expression analysis
 To start the analysis, click **Run Analysis** on the dashboard and then **New DEGs Analysis**. After that, follow the indications step-by-step described on the user interface to set and start the analysis. For the differential expression analysis, six steps are required.
-1. **Choose name and type**. Here users can write the *identification code* of the samples, the *analysis name*, and select the previously generated sample group (read the previous section) that it is automatically made after the identification and quantification analysis step (RNA-Seq analysis; small RNA-Seq analysis; circular RNA analysis). Click **Next** to proceed with the next step.
+1. **Choose name and type**. Here users can write the *identification code* of the samples, the *analysis name*, and select the previously generated sample group (read the previous section) that it is automatically made after the identification and quantification analysis step (RNA-Seq analysis; small RNA-Seq analysis; circRNA analysis). Click **Next** to proceed with the next step.
 
 <img src="screen/DE_1.png" width="600" hight="400" hspace="120">
 
