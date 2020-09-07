@@ -18,7 +18,7 @@ To start the analysis, click **Run Analysis** on the dashboard and then **New DE
 
 <img src="screen/DE_4.png" width="600" hight="400" hspace="120">
 
-5. **Filtering Parameters**. Here users can choose if use several filtering criteria for the selection of genes\transcripts to be considered for the differential expression analysis. Users can choose to filter genes\transcripts according to their length, the average number of mapped reads, overall expression, and the prevalence of that genes\transcripts across all the analyzed samples by indicating the percentage of them, which have to express that gene\transcript, and its threshold number of mapped reads in order to be considered expressed. After that all the filtering criteria for the transcript selection have been selected, click **Next** to proceed with the next step.
+5. **Filtering Parameters**. Here users can choose if use several filtering criteria for the selection of genes\transcripts to be considered for the differential expression analysis. Users can choose to filter genes\transcripts according to their length, the average number of mapped reads, overall expression, and the prevalence of that genes\transcripts across all the analyzed samples by indicating the percentage of them, which have to express that gene\transcript, and its threshold number of mapped reads in order to be considered expressed. After that all the filtering criteria for the gene\transcript selection have been selected, click **Next** to proceed with the next step.
 
 <img src="screen/DE_5a.png" width="600" hight="400" hspace="120"><img src="screen/DE_5b.png" width="600" hight="400" hspace="120">
 
