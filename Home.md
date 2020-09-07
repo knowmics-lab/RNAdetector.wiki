@@ -1,9 +1,9 @@
 <img src="screen/logoRNAdetectorBlack.png" width="300" hight="200">
 
-***RNAdetector*** is a user-friendly software for the analysis of RNA-Seq data.
+***RNAdetector*** is a user-friendly software for the analysis of RNA-Seq, small RNA-Seq, and circRNA-Seq data.
 
 The software can perform several analyses such as:
-- Quantification and normalization of RNA-Seq, small RNA-Seq, and circRNA-Seq data
+- Quantification and normalization
 - Differential expression analysis
 - miRNA-sensitive topological pathway analysis.
 
