@@ -3,7 +3,7 @@
 ## Sample group
 Once that one of the above-mentioned analysis is completed, if it was executed on multiple samples, a ***sample group*** of those samples will be automatically created. A sample group includes all the samples analyzed for that project and contains all the samples' information which is essential for the further analyses implemented in **RNAdetector** such as the *differential expression analysis* and *pathway analysis* (read the next sections).
 
-However, **if users want to analyze only a subgroup of a previously created sample group or merge more sample groups in a new single sample group** it is possible by using the ***New Samples Group*** function available from our dashboard. To create a new sample group three steps are required
+However, **if users want to analyze only a subgroup of a previously created sample group or merge more sample groups in a new final sample group** it is possible by using the ***New Samples Group*** function available from our dashboard. To create a new sample group three steps are required
 1. **Choose name and type**. Here users can write the *sample code*, the *analysis name*, and select the *samples type* (Long RNAs, Small RNAs, or Circ RNAs). If users wish to create a new annotation for the samples, you have to select the *De Novo Annotation* option. This option will create a novel sample annotation using the provided description files (in TSV format). The sample code is used for further analysis and it identifies the samples during the analysis. Therefore, it must be a string without any spaces (only letters, numbers, and dashes). Click **Next** to proceed with the next step.
 
 <img src="screen/sampleGroup_1.png" width="600" hight="400" hspace="120">
