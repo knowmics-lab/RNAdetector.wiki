@@ -9,7 +9,8 @@ Before proceeding with the analysis, users have to download reference indexed ge
 <img src="screen/refSeq_3.png" width="600" hight="400" hspace="120">
 
 ### Upload additional reference genomes \ transcriptomes
-If users want to analyze additional species, they can do it by uploading their genomes \ transcriptomes in FASTA format. Additional FASTA genomes \ transcriptome can be uploaded from the **Reference Sequences** section of our dashboard by clicking the icon ***Add*** in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
+If users want to analyze additional species, they can do it by uploading their genomes \ transcriptomes in FASTA format. FASTA genomes can be download from [ENSEMBL](https://www.ensembl.org/info/data/ftp/index.html) 
+Additional FASTA genomes \ transcriptome can be uploaded from the **Reference Sequences** section of our dashboard by clicking the icon ***Add*** in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
 1. **Choose a name**. Write the name of the reference organism. It must contain only letters, numbers, and dashes.
 
 <img src="screen/add_ref_1.png" width="600" hight="400" hspace="120">
