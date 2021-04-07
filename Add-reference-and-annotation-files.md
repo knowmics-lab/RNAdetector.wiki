@@ -14,7 +14,7 @@ If users want to analyze additional species, they can do it by uploading their g
 
 <img src="screen/add_ref_1.png" width="600" hight="400" hspace="120">
 
-2. **Select aligners**. Choose which alignment tool will be used for these sequences (users can select more than one). Based on the selected algorithms, the appropriate indexed methods will be used.
+2. **Select aligners**. Choose which alignment tool will be used for these sequences (users can select more than one). Based on the selected algorithms (BWA, STAR, HISAT2, SALMON), the appropriate indexed methods will be used.
 
 <img src="screen/add_ref_2.png" width="600" hight="400" hspace="120">
 
