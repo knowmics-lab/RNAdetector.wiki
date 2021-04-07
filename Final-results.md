@@ -5,8 +5,8 @@ All the running analyses and, in the end, their results are shown in the ***Jobs
 
 ### Output files - Differential expression analysis
 Navigating through the graphical final report users can download:
-- Harmonized raw count matrices
-- Normalized count matrices
+- Harmonized raw count matrix
+- Normalized count matrix
 - Whole results list for each comparison
 - DEGs list for each comparison
 - Several plots
