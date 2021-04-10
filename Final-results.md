@@ -8,7 +8,7 @@ All the running analyses and, in the end, their results are shown in the ***Jobs
 - save the final report
 - navigate the results from the output folders (see below the list of output files produced by RNAdetector).
 
-*NOTE:* BAM files produced during the alignment step can also be downloaded by users.
+**NOTE:** BAM files produced during the alignment step can also be downloaded by users.
 
 ### Output files - Differential expression analysis
 Navigating through the graphical final report of the differential expression analysis users can download:
