@@ -1,0 +1,76 @@
+<img src="screen/logoRNAdetectorBlack.png" width="300" hight="200">
+
+## Installing RNAdetector on the cloud
+### Introduction
+
+RNAdetector uses a client-server architecture for flexibility and easy deployment. The server can be easily installed on a local or remote cluster and the GUI will provide all its functions seamlessly.
+At the present time, RNAdetector can be installed on a **kubernetes** cluster (on a local infrastructure or through a cloud-based service such as Google Cloud, Amazon AWS, or Microsoft Azure) or on a local server through **docker-compose**.
+In the following sections, we will detail the procedures needed to deploy RNAdetector on such architectures, and how to connect the GUI to a remote cluster.
+
+### Docker-compose deployment
+
+First, you need to have a docker environment already installed on your server and an user account allowed to deploy docker containers. To verify if docker is available for your user account, you can run the following command:
+
+```console
+$ docker run --rm hello-world
+```
+
+The command downloads a test image and runs it in a container. When the container runs, it prints an information message and exits:
+
+<p align="center"><img src="screen/deployment/docker-compose/hello_world_output.png" alt="docker run --rm hello-world" width="400"></p>
+
+*If Docker is not available in your system, please install it by following the procedure for your linux distribution.*
+
+You will also need **docker-compose** for an easy deployment of RNAdetector. You can test if it is already installed in your system by running the `docker-compose --version` command:
+
+```console
+$ docker-compose --version
+docker-compose version 1.29.1, build 1110ad01
+```
+
+If **docker-compose** is not available, please follow the installation procedure at the [Docker Docs](https://docs.docker.com/compose/install/) website.
+
+Now, to deploy RNAdetector, you can perform the following procedure:
+
+1. Download and extract the content of the RNAdetector repository from the following URL: **https://github.com/alessandrolaferlita/RNAdetector/archive/refs/heads/master.zip**
+```console
+$ wget https://github.com/alessandrolaferlita/RNAdetector/archive/refs/heads/master.zip && unzip master.zip
+```
+
+2. Enter the **RNAdetector-master/cloud/docker-compose/**
+
+```console
+$ cd RNAdetector-master/cloud/docker-compose/
+```
+
+3. Edit the **deploy.conf** file with your preferred text editor. This file is fundamental for the deployment and the security of your installation.
+You will need to set the `APP_PORT` variable to a free network port on your machine. The port is used by the GUI to connect to your server. The `APP_URL` variable is used to set an user-friendly URL for your machine. If you don't know leave the default value. The `APP_KEY` variable is fundamental for the session encryption. A random value can be generated at the following link [https://rnadetector.atlas.dmi.unict.it/key-generate.php](https://rnadetector.atlas.dmi.unict.it/key-generate.php). Finally, the `DB_PASSWORD` variable is the password used for the internal database. A strong and complicated password is the best choice for security and privacy.
+
+<p align="center"><img src="screen/deployment/docker-compose/deploy_conf_edit.png" alt="docker run --rm hello-world" width="400"></p>
+
+4. Now you can perform the deployment using the **deploy.bash** script. First run the `./deploy.bash mysql` command:
+
+<p align="center"><img src="screen/deployment/docker-compose/deploy_bash_mysql.png" alt="docker run --rm hello-world" width="400"></p>
+
+5. To check whether the database server is running you can run the `./deploy.bash logs` command. When the database is started you will get the following output:
+
+```console
+$ ./deploy.bash logs
+....
+....
+mysql_1        | 2021-04-18T18:20:57.524724Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.0.23'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
+
+```
+
+6. Now, you can run the `./deploy.bash app` command to start the RNAdetector server.
+
+<p align="center"><img src="screen/deployment/docker-compose/deploy_bash_app.png" alt="docker run --rm hello-world" width="500"></p>
+
+7. After a few minutes, the RNAdetector server will be available at the url **http://*YOUR_IP_ADDRESS*:*APP_PORT*/**. Where `YOUR_IP_ADDRESS` is the ip address (or URL) of your machine, and `APP_PORT` is the number you specified in the **deploy.conf** file.
+
+8. To conclude the server setup, you can follow the procedure detailed in the section **TODO** at the bottom of this page.
+
+### Kubernetes deployment
+
+This section is  still a work in progess.
+
