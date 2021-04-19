@@ -4,7 +4,9 @@
 - Windows Professional
 - macOS
 - Linux
-***RNAdetector*** can also be installed in public cloud environments provided by users such as Windows Azure, Google Cloud, and Amazon AWS. For more details about how to setup RNAdetector in your cloud read 
+
+***RNAdetector*** can also be installed in public cloud environments provided by users such as Windows Azure, Google Cloud, and Amazon AWS. For more details about how to install RNAdetector in your cloud read [here] (https://github.com/alessandrolaferlita/RNAdetector/wiki/Cloud-Install).
+
 This page details the setup procedure on the major platforms.
 
 ## System Requirements
