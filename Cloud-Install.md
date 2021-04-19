@@ -1,4 +1,4 @@
-<img src="screen/logoRNAdetectorBlack.png" width="300" hight="200">
+<img src="screen/logoRNAdetectorBlack.png" width="300" alt="RNAdetector">
 
 ## Installing RNAdetector on the cloud
 ### Introduction
@@ -72,5 +72,26 @@ mysql_1        | 2021-04-18T18:20:57.524724Z 0 [System] [MY-010931] [Server] /us
 
 ### Kubernetes deployment
 
-This section is  still a work in progess.
+RNAdetector can be deployed in any Kubernetes cluster using the **kubectl** utility. We provide two configurations: single instance or scalable instance. The first configuration is suitable for a single user or when the Kubernetes cluster has a single node. For use with multiple users, the second configuration is recommended since it provides a scalable environment.
 
+Each node in the Kubernetes cluster should have at least 8 cores and 16Gb of RAM for use with Salmon or Hisat2. For STAR, we recommend at least 32Gb of RAM per single instance. A minimum of 2Tb of disk space is suggested.
+
+Since many cloud providers have a Kubernetes service, it is also possible to deploy RNAdetector to these facilities. Our configuration files are also suitable for cloud deployment. To create a cluster, refer to each provider's guide:
+
+  * **Google Cloud Platform**:  [https://cloud.google.com/kubernetes-engine/docs/how-to/creating-a-zonal-cluster](https://cloud.google.com/kubernetes-engine/docs/how-to/creating-a-zonal-cluster)
+  * **Amazon AWS**: [https://docs.aws.amazon.com/eks/latest/userguide/getting-started-console.html](https://docs.aws.amazon.com/eks/latest/userguide/getting-started-console.html)
+  * **Microsoft Azure**: [https://www.youtube.com/watch?v=OP4L0es8WNo](https://www.youtube.com/watch?v=OP4L0es8WNo)
+  
+Installing **kubectl** depends on your operating system. Refer to the Kubernetes docs for more details:
+
+  * **Linux**: [https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/](https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/)
+  * **Windows**: [https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/](https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/)
+  * **MacOs**: [https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/](https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/)
+
+You will also need to configure **kubectl** to connect to your cluster. Please refer to your provider for more details. For cloud providers, the following resources might be used:
+
+  * **Google Cloud Platform**:  [https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl](https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl)
+  * **Amazon AWS**: [https://docs.aws.amazon.com/eks/latest/userguide/getting-started-console.html](https://docs.aws.amazon.com/eks/latest/userguide/getting-started-console.html) section **Configure your computer to communicate with your cluster**
+  * **Microsoft Azure**: [https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough-portal](https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough-portal#connect-to-the-cluster) section **Connect to the cluster**
+  
+Now, you are ready to deploy RNAdetector on a Kubernetes cluster. The following procedure will provide a provider-agnostic example.
