@@ -16,7 +16,7 @@ If users want to analyze additional species, they can do it by uploading their g
 
 2. **Select aligners**. Choose which alignment tool will be used for these sequences (users can select more than one). Based on the selected algorithms (BWA, STAR, HISAT2, SALMON), the appropriate indexed methods will be used.
 
-** Note:** to index medium\large genomes more than 32GB of RAM might be required. If you are planning to analyze a custom medium\large genome, you should consider installing ***RNAdetector** in a local powerful server or in a cloud environment. Read [here](https://github.com/alessandrolaferlita/RNAdetector/wiki/Cloud-Install) for more details about installing ***RNAdetector*** on one of the supported cloud.
+**Note:** to index medium\large genomes more than 32GB of RAM might be required. If you are planning to analyze a custom medium\large genome, you should consider installing ***RNAdetector*** in a local powerful server or in a cloud environment. Read [here](https://github.com/alessandrolaferlita/RNAdetector/wiki/Cloud-Install) for more details about installing ***RNAdetector*** on one of the supported clouds.
 
 <img src="screen/add_ref_2.png" width="600" hight="400" hspace="120">
 
