@@ -3,13 +3,13 @@
 ## Installing RNAdetector on the cloud
 ### Introduction
 
-RNAdetector uses a client-server architecture for flexibility and easy deployment. The server can be easily installed on a local or remote cluster and the GUI will provide all its functions seamlessly.
-At the present time, RNAdetector can be installed on a **kubernetes** cluster (on a local infrastructure or through a cloud-based service such as Google Cloud, Amazon AWS, or Microsoft Azure) or on a local server through **docker-compose**.
-In the following sections, we will detail the procedures needed to deploy RNAdetector on such architectures, and how to connect the GUI to a remote cluster.
+RNAdetector uses a client-server architecture for flexibility and easy deployment. The server can be easily installed on a local or remote cluster, and the GUI will provide all its functions seamlessly.
+At present, RNAdetector can be installed on a **Kubernetes** cluster (on local infrastructure or through a cloud-based service such as Google Cloud, Amazon AWS, or Microsoft Azure) or a local server through **docker-compose**.
+In the following sections, we will detail the procedures needed to deploy RNAdetector on such architectures and connect the GUI to a remote cluster.
 
 ### Docker-compose deployment
 
-First, you need to have a docker environment already installed on your server and an user account allowed to deploy docker containers. To verify if docker is available for your user account, you can run the following command:
+First, you need to have a docker environment already installed on your server and a user account allowed to deploy docker containers. To verify if docker is available for your user account, you can run the following command:
 
 ```console
 $ docker run --rm hello-world
@@ -19,9 +19,9 @@ The command downloads a test image and runs it in a container. When the containe
 
 <p align="center"><img src="screen/deployment/docker-compose/hello_world_output.png" alt="docker run --rm hello-world" width="400"></p>
 
-*If Docker is not available in your system, please install it by following the procedure for your linux distribution.*
+*If Docker is not available in your system, please install it by following the procedure for your Linux distribution.*
 
-You will also need **docker-compose** for an easy deployment of RNAdetector. You can test if it is already installed in your system by running the `docker-compose --version` command:
+You will also need **docker-compose** for easy deployment of RNAdetector. You can test if it is already installed in your system by running the `docker-compose --version` command:
 
 ```console
 $ docker-compose --version
@@ -44,7 +44,7 @@ $ cd RNAdetector-master/cloud/docker-compose/
 ```
 
 3. Edit the **deploy.conf** file with your preferred text editor. This file is fundamental for the deployment and the security of your installation.
-You will need to set the `APP_PORT` variable to a free network port on your machine. The port is used by the GUI to connect to your server. The `APP_URL` variable is used to set an user-friendly URL for your machine. If you don't know leave the default value. The `APP_KEY` variable is fundamental for the session encryption. A random value can be generated at the following link [https://rnadetector.atlas.dmi.unict.it/key-generate.php](https://rnadetector.atlas.dmi.unict.it/key-generate.php). Finally, the `DB_PASSWORD` variable is the password used for the internal database. A strong and complicated password is the best choice for security and privacy.
+You will need to set the `APP_PORT` variable to a free network port on your machine. The GUI uses the port to connect to your server. The `APP_URL` variable is used to set a user-friendly URL for your machine. If you don't know, leave the default value. The `APP_KEY` variable is fundamental for the session encryption. You can generate a random value at the following link [https://rnadetector.atlas.dmi.unict.it/key-generate.php](https://rnadetector.atlas.dmi.unict.it/key-generate.php). Finally, the `DB_PASSWORD` variable is the password used for the internal database. A strong and complicated password is the best choice for security and privacy.
 
 <p align="center"><img src="screen/deployment/docker-compose/deploy_conf_edit.png" alt="docker run --rm hello-world" width="400"></p>
 
@@ -66,7 +66,7 @@ mysql_1        | 2021-04-18T18:20:57.524724Z 0 [System] [MY-010931] [Server] /us
 
 <p align="center"><img src="screen/deployment/docker-compose/deploy_bash_app.png" alt="docker run --rm hello-world" width="500"></p>
 
-7. After a few minutes, the RNAdetector server will be available at the url **http://*YOUR_IP_ADDRESS*:*APP_PORT*/**. Where `YOUR_IP_ADDRESS` is the ip address (or URL) of your machine, and `APP_PORT` is the number you specified in the **deploy.conf** file.
+7. After a few minutes, the RNAdetector server will be available at the URL **http://*YOUR_IP_ADDRESS*:*APP_PORT*/**. Where `YOUR_IP_ADDRESS` is the IP address (or URL) of your machine, and `APP_PORT` is the number you specified in the **deploy.conf** file.
 
 8. To conclude the server setup, you can follow the procedure detailed in the section **Setting up RNAdetector server** at the bottom of this page.
 
@@ -88,7 +88,7 @@ Installing **kubectl** depends on your operating system. Refer to the Kubernetes
   * **Windows**: [https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/](https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/)
   * **MacOs**: [https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/](https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/)
 
-You will also need to configure **kubectl** to connect to your cluster. Please refer to your provider for more details. For cloud providers, the following resources might be used:
+You will also need to configure **kubectl** to connect to your cluster. Please refer to your provider for more details. For cloud providers, you might use the following resources:
 
   * **Google Cloud Platform**:  [https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl](https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl)
   * **Amazon AWS**: [https://docs.aws.amazon.com/eks/latest/userguide/getting-started-console.html](https://docs.aws.amazon.com/eks/latest/userguide/getting-started-console.html) section **Configure your computer to communicate with your cluster**
@@ -101,7 +101,7 @@ Now, you are ready to deploy RNAdetector on a Kubernetes cluster. The following 
 $ wget https://github.com/alessandrolaferlita/RNAdetector/archive/refs/heads/master.zip && unzip master.zip
 ```
 
-2. If you wish to perform a single instance deployment, enter the **RNAdetector-master/cloud/kubernetes/single-instance/** directory. For a scalable instance deployment, please use the **RNAdetector-master/cloud/kubernetes/scalable-instance/**. The rest of this guide will use the *scalable instance* example.
+2. If you wish to perform a single-instance deployment, enter the **RNAdetector-master/cloud/kubernetes/single-instance/** directory. For a scalable instance deployment, please use the **RNAdetector-master/cloud/kubernetes/scalable-instance/**. The rest of this guide will use the *scalable instance* example.
 
 ```console
 $ cd RNAdetector-master/cloud/kubernetes/scalable-instance/
@@ -117,32 +117,32 @@ $ cd RNAdetector-master/cloud/kubernetes/scalable-instance/
 $ kubectl create secret generic rnadetector --from-literal=mysql_password="[MYSQL_PASSWORD]"--from-literal=rnadetector_key="[APP_KEY]"
 ```
 
-The `APP_KEY` variable is fundamental for the session encryption. A random value can be generated at the following link [https://rnadetector.atlas.dmi.unict.it/key-generate.php](https://rnadetector.atlas.dmi.unict.it/key-generate.php). The `DB_PASSWORD` variable is the password used for the internal database. A strong and complicated password is the best choice for security and privacy.
+The `APP_KEY` variable is fundamental for the session encryption. You can generate a random value at the following link [https://rnadetector.atlas.dmi.unict.it/key-generate.php](https://rnadetector.atlas.dmi.unict.it/key-generate.php). The `DB_PASSWORD` variable is the password used for the internal database. A strong and complicated password is the best choice for security and privacy.
 
 5. After storing the secrets, you can deploy the internal database with:
 ```console
 $ kubectl apply -f 01-mysql-volume.yml && kubectl create -f 02-mysql-container.yml && kubectl create -f 03-mysql-service.yml 
 ```
 You can verify that the server is running by using the `kubectl get pods` command.
-If the pod is being created you will see an output similar to this:
+If the pod is being created, you will see an output similar to this:
 ```console
 $ kubectl get pods
 NAME                    READY   STATUS              RESTARTS   AGE
 mysql-b69697994-w8jhc   0/1     ContainerCreating   0          20s
 ```
-When the pod has been created the output will be the following:
+When the pod has been created, the output will be the following:
 ```console
 $ kubectl get pods
 NAME                    READY   STATUS    RESTARTS   AGE
 mysql-b69697994-w8jhc   1/1     Running   0          28s
 ```
 
-7. As soon as the mysql pod is running, you can create the RNAdetector instance with:
+7. As soon as the MySQL pod is running, you can create the RNAdetector instance with:
 ```console
 $ kubectl apply -f 04-rnadetector-volume.yml && kubectl create -f 05-rnadetector-container.yml 
 ```
 You can verify that the server is running by using the `kubectl get pods` command.
-If the pod is being created you will see an output similar to this:
+If the pod is being created, you will see an output similar to this:
 ```console
 $ kubectl get pods
 NAME                          READY   STATUS              RESTARTS   AGE
@@ -170,7 +170,7 @@ $ kubectl create -f 06-rnadetector-scaler.yml
 ```console
 $ kubectl create -f 07-rnadetector-service.yml
 ```
-To determine the IP address (or URL) to use for connecting to the RNAdetector service you can use the `kubectl get svc` command and look at the "External IP" column corresponding with the **rnadetector** service.
+To determine the IP address (or URL) to use for connecting to the RNAdetector service, you can use the `kubectl get svc` command and look at the "External IP" column corresponding with the **rnadetector** service.
 ```console
 $ kubectl get svc
 NAME          TYPE           CLUSTER-IP    EXTERNAL-IP     PORT(S)        AGE
@@ -178,7 +178,7 @@ kubernetes    ClusterIP      10.8.0.1      <none>          443/TCP        32m
 mysql         ClusterIP      10.8.13.157   <none>          3306/TCP       19m
 rnadetector   LoadBalancer   10.8.13.65    35.188.21.199   80:31732/TCP   48s
 ```
-In this example you will be able to connect using the url http://35.188.21.199/
+In this example, you will connect using the hostname **35.188.21.199** and the port **80**.
 
 10. To conclude the server setup, you can follow the procedure detailed in the section **Setting up RNAdetector server** at the bottom of this page.
 
@@ -186,7 +186,7 @@ In this example you will be able to connect using the url http://35.188.21.199/
 
 After the RNAdetector container has been started, a public web server is activated and a default user account is created. Therefore, the first step for setting up the server is creating a new user account and removing the default user.
 
-1. You shoud access the URL of the RNAdetector server
+1. You should access the URL of the RNAdetector server
 2. Click on the **Login** button at the top-right corner of the web page.
 
 <p align="center"><img src="screen/deployment/ws/ws-login.png" alt="docker run --rm hello-world" width="500"></p>
@@ -202,7 +202,7 @@ After the RNAdetector container has been started, a public web server is activat
 <p align="center"><img src="screen/deployment/ws/ws-users.png" alt="docker run --rm hello-world" width="500"></p>
 <p align="center"><img src="screen/deployment/ws/ws-new-user.png" alt="docker run --rm hello-world" width="500"></p>
 
-6. By clicking on the **Create user** button, a new account will be created and you will be redirected to the users list.
+6. By clicking on the **Create user** button, you will create a new user account, and you will be redirected to the users list.
 
 <p align="center"><img src="screen/deployment/ws/ws-users-1.png" alt="docker run --rm hello-world" width="500"></p>
 
