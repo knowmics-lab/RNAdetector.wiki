@@ -2,7 +2,7 @@
 
 ## Add reference genomes \ transcriptomes and annotation files
 ### Download reference genomes and\or transcriptomes with their relative annotation files from the remote repository
-Before proceeding with the analysis, users have to download reference indexed genomes and transcriptomes available in our remote repository or upload additional ones from users' computers by using the **Reference Sequences** section available from our dashboard and following step-by-step the indication showed on the user interface (read the next paragraph). To download reference indexed genomes and\or transcriptomes from our remote repository click on the icon ***Install from repository*** that appears after few seconds in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
+Before proceeding with the analysis, users have to download reference indexed genomes and transcriptomes available in our remote repository or upload additional ones from users' computers by using the **Reference Sequences** section available from our dashboard and following step-by-step indication showed on the user interface (read the next paragraph). To download reference indexed genomes and\or transcriptomes from our remote repository click on the icon ***Install from repository*** that appears after few seconds in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
 
 <img src="screen/refSeq_1.png" width="600" hight="400" hspace="120">
 <img src="screen/refSeq_2.png" width="600" hight="400" hspace="120">
