@@ -1,6 +1,9 @@
 <img src="screen/logoRNAdetectorBlack.png" width="300" hight="200">
 
-***RNAdetector*** is a cross-platform application backed by a customized docker image to minimize the dependencies.
+***RNAdetector*** is a cross-platform application backed by a customized docker image to minimize the dependencies. The supported operating systems are:
+- Windows Professional
+- macOS
+- Linux
 
 This page details the setup procedure on the major platforms.
 
