@@ -1,4 +1,5 @@
 <img src="screen/logoRNAdetectorBlack.png" width="300" alt="RNAdetector">
+
 ### Introduction
 
 RNAdetector uses a client-server architecture for flexibility and easy deployment. The server can be easily installed on a local or remote cluster, and the GUI will provide all its functions seamlessly.
