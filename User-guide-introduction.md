@@ -11,3 +11,5 @@ Once one of the abovementioned analysis is performed, it is possible to execute 
 
 - **Differential expression analysis** to compare the difference in the expression profile of such RNA molecules between case vs control samples
 - **Pathway analysis** to execute a  miRNA-sensitive topological pathway analysis on the results obtained by the differential expression analysis. However, only the differentially expressed ***mRNAs*** and ***miRNAs*** can be analyzed.
+
+Read the next pages for more details.
