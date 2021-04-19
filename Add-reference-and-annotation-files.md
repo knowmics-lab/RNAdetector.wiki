@@ -27,7 +27,7 @@ If users want to analyze additional species, they can do it by uploading their g
 ### Upload additional annotation files
 If users want to analyze additional ncRNAs classes or mRNAs of additional species (read the previous paragraph to see how to analyze additional species), they can do it by uploading their genomic coordinates in GTF or BED format. Additional *GTF* or *BED* genome annotation files can be uploaded from the **Annotations** section of our dashboard by clicking the icon ***Add*** in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
 
-**Note:** The GTF files of all organisms whose genome has been sequenced can be found on [Ensembl](http://www.ensembl.org/info/data/ftp/index.html). Other databases can be used to download the GTF files of specific classes of ncRNAs
+**Note:** The GTF files of all organisms whose genome has been sequenced can be found on [Ensembl](http://www.ensembl.org/info/data/ftp/index.html). Other databases can also be used to download the GTF files of specific classes of ncRNAs.
 
 <img src="screen/annotations.png" width="600" hight="400" hspace="120">
 
