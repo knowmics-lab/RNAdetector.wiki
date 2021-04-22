@@ -31,9 +31,10 @@ If users want to analyze additional species, they can do it by uploading their g
 
 2. **Select aligners**. Choose which alignment tool will be used for these sequences (users can select more than one). Based on the selected algorithms (BWA, STAR, HISAT2, SALMON), the appropriate indexed methods will be used.
 
-**Note:** to index medium\large genomes more than 32GB of RAM might be required. If you are planning to analyze a custom medium\large genome, you should consider installing **_RNAdetector_** in a local powerful server or in a cloud environment. Read [here](https://github.com/alessandrolaferlita/RNAdetector/wiki/Installing-RNAdetector-on-the-cloud) for more details about installing **_RNAdetector_** on one of the supported clouds.
-
 <img src="screen/add_ref_2.png" width="600" hight="400" hspace="120">
+
+**Note:** to index medium\large genomes more than 32GB of RAM might be required. If you are planning to analyze a custom medium\large genome, you should consider installing **_RNAdetector_** in a local powerful server or in a cloud environment. Please consult the following reference [here](https://github.com/alessandrolaferlita/RNAdetector/wiki/Installing-RNAdetector-on-the-cloud) for more details concerning the installation of **_RNAdetector_** on one of the supported cloud environments.
+
 
 3. **Select a file**. Upload the genome \ transcriptome sequence in FASTA format and click **_Save_** to start the upload and index process.
 
@@ -47,7 +48,7 @@ If users want to analyze additional ncRNAs classes or mRNAs of additional specie
 
 <img src="screen/annotations.png" width="600" hight="400" hspace="120">
 
-1. **Choose a name**. Write a name for the new annotation file. It must contain only letters, numbers, and dashes.
+1. **Choose a name**. Write a name for the new annotation file. It has to contain only letters, numbers, and dashes.
 
 <img src="screen/add_ann_1.png" width="600" hight="400" hspace="120">
 
