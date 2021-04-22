@@ -4,11 +4,19 @@
 
 ### Downloading from RNAdetector repository
 
-Before proceeding with the analysis, users have to download reference indexed genomes and transcriptomes available through our remote repository. On the other hand, users can upload additional genomes/transcriptomes from their local computers by using the **Reference Sequences** section available from our dashboard. The user interface has a step-by-step procedure to perform such upload (please refer to the next paragraph). To download reference genomes or transcriptomes from our remote repository click on the icon **_Install from repository_** that appears after few seconds in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
-
+Before proceeding with the analysis, users have to download reference indexed genomes and transcriptomes from our remote repository and available through  the **Reference Sequences** section.
+ 
 <img src="screen/refSeq_1.png" width="600" hight="400" hspace="120">
+
+To download reference genomes or transcriptomes from our remote repository click on the icon **_Install from repository_** that appears after few seconds in the upper right section of the user interface. 
+
 <img src="screen/refSeq_2.png" width="600" hight="400" hspace="120">
+Next follow the step-by-step procedure detailed in the user interface. 
 <img src="screen/refSeq_3.png" width="600" hight="400" hspace="120">
+
+
+On the other hand, users can upload additional genomes/transcriptomes from their local computers by using the **Reference Sequences** section available from our dashboard. The user interface has a step-by-step procedure to perform such upload (please refer to the next paragraph).
+
 
 ### Upload additional reference genomes/transcriptomes
 
