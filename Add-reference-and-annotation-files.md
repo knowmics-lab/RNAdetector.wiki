@@ -12,7 +12,9 @@ To download reference genomes or transcriptomes from our remote repository click
 
 
 <img src="screen/refSeq_2.png" width="600" hight="400" hspace="120">
+
 Once the proces finishes the reference genome/transcriptome will appear in the panel.
+
 <img src="screen/refSeq_3.png" width="600" hight="400" hspace="120">
 
 
