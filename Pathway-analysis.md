@@ -6,12 +6,12 @@ Once the differential expression analysis is completed (read the previous sectio
 
 1. **Choose name and type**. Here users can write the _sample code_, the _analysis name_, and selected the results of the differential expression analysis to be used for the pathway analysis (All the completed differential expression analysis are automatically listed in the **_Select one DEGs analysis_** bar). Click **Next** to proceed with the next step.
 
-<img src="screen/pathway_1.png" width="600" hight="400" hspace="120">
+<img src="screen/pathway_1.png" width="800" hight="600" hspace="45">
 
 2. **DEGs Analysis Parameters**. Here users can choose the criteria for the selection of the differentially expressed transcripts (mRNAs and miRNAs) to be used for the pathway analysis by writing the p-value cutoff and the Log-Fold change threshold. Click **Next** to proceed with the next step.
 
-<img src="screen/pathway_2.png" width="600" hight="400" hspace="120">
+<img src="screen/pathway_2.png" width="800" hight="600" hspace="45">
 
 3. **Pathway Analysis Parameters**. Here users can choose the organism to be used for the pathway analysis and the p-values threshold for the selection of the statistically significant perturbated pathways. After entering all the parameters, you can start the analysis by clicking on the **Start Analysis** button.
 
-<img src="screen/pathway_3.png" width="600" hight="400" hspace="120">
+<img src="screen/pathway_3.png" width="800" hight="600" hspace="45">
