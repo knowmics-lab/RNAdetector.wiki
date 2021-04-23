@@ -1,12 +1,17 @@
 <img src="screen/logoRNAdetectorBlack.png" width="300" hight="200">
 
-***RNAdetector*** is a user-friendly software for the analysis of mRNAs and\or ncRNAs from RNA-Seq, small RNA-Seq, and circRNA-Seq data.
+**_RNAdetector_** is a user-friendly software, deployable also as a cloud-based system, for the analysis of mRNAs or ncRNAs from RNA-Seq, small RNA-Seq, and circRNA-Seq data.
+
+<img src="screen/intro_screen.png" width="600" hight="400" hspace="120">
 
 The software can perform several analyses such as:
+
 - Quantification and normalization
 - Differential expression analysis
 - miRNA-sensitive topological pathway analysis.
 
-***RNAdetector*** supports any organisms whose genomes\transcriptoms have been sequenced. However, some commonly studied species such as ***Human***, ***Mouse***, and ***C.elegans*** are available for download in our remote repository.
+**_RNAdetector_** supports any organisms whose genomes\transcriptoms have been sequenced. However, some commonly studied species such as **_Human_**, **_Mouse_**, and **_C.elegans_** are available for download in our remote repository.
 
-In any case, ***any other organisms*** can be easily added by uploading their genomes and\or transcriptomes and the genomic coordinates of the RNA molecules intended to be analyzed following the step-by-step procedures detailed in the user interface.
+In any case, **_any other organisms_** can be easily added by uploading their genomes or transcriptomes and the genomic coordinates of the RNA molecules intended to be analyzed following the step-by-step procedures detailed in the user interface.
+
+Read the different pages of this user guide for more details.

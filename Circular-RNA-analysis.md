@@ -1,8 +1,8 @@
 <img src="screen/logoRNAdetectorBlack.png" width="300" hight="200">
 
 ## Circular RNA analysis
-To start the analysis, click **Run Analysis** on the dashboard and then **CircRNA Analysis**. After that, follow the indications step-by-step described on the user interface to set and start the analysis. Four steps are required
-1. **Choose type**. Here users have to indicate the *sample Code*, the *Analysis Name*, the *Input Type* (FASTQ, BAM, SAM), and *sequencing strategy* (paired-end or single-end). *Sample code* is used for further analyses such as the Differential Expression Analysis. It identifies the sample during the analysis, therefore, it should be a string without any spaces (only letters, numbers, and dashes). Click **Next** to proceed with the next step.
+To start the analysis, click **Run Analysis** on the dashboard and then **CircRNA Analysis**. After that, follow the indications step-by-step described on the user interface to set and start the analysis. Four steps are required:
+1. **Choose type**. Here users have to indicate the *sample Code*, the *Analysis Name*, the *Input Type* (FASTQ, BAM, SAM), and *sequencing strategy* (paired-end or single-end). *Sample code* will be used for further analyses such as the Differential Expression Analysis. It identifies the sample during the analysis, therefore, it should be a string without any spaces (only letters, numbers, and dashes). Click **Next** to proceed with the next step.
 
 <img src="screen/circSeq_1.png" width="600" hight="400" hspace="120">
 
