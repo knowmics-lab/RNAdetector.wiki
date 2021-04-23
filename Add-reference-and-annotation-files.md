@@ -4,19 +4,17 @@
 
 ### Downloading from RNAdetector repository
 
-Before proceeding with the analysis, users have to download reference indexed genomes and transcriptomes from our remote repository and available through  the **Reference Sequences** section (see the example figures below).
+Before proceeding with the analysis, users have to download reference genomes and transcriptomes from our remote repository and available through the **Reference Sequences** section (see the example figures below).
  
 <img src="screen/refSeq_1.png" width="600" hight="400" hspace="120">
 
-To download reference genomes or transcriptomes from our remote repository click on the icon **_Install from repository_** that appears after few seconds in the upper right section of the user interface. Next follow the step-by-step procedure detailed in the user interface. 
-
+To download reference genomes or transcriptomes from our remote repository click on the icon **_Install from repository_** that appears after few seconds in the upper right section of the user interface. Notice that the icon will not show if no internet connection is available. Next, select one or more genomes/transcriptomes to download and click **Install** to begin the process.
 
 <img src="screen/refSeq_2.png" width="600" hight="400" hspace="120">
 
-Once the proces finishes the reference genome/transcriptome will appear in the panel.
+As soon as you click the **Install** button, a new job will be created. You can follow its progress in the **Jobs** section. Once the job finishes, all selected genomes/transcriptomes will appear in the references list. All genome annotations included in the selected genomes/transcriptomes will also appear in the **Annotations** list.
 
 <img src="screen/refSeq_3.png" width="600" hight="400" hspace="120">
-
 
 On the other hand, users can upload additional genomes/transcriptomes from their local computers by using the **Reference Sequences** section available from our dashboard. The user interface has a step-by-step procedure to perform such upload (please refer to the next paragraph).
 
