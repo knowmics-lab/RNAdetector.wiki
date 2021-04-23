@@ -235,7 +235,7 @@ After the RNAdetector container has been started, a public web server is activat
 
 <p align="center"><img src="screen/deployment/rnadetector-04.png" alt="docker run --rm hello-world" width="500"></p>
 
-8. **Congratulations! You are ready to use RNAdetector!**
+8. **Congratulations! You are ready to use our cloud-based RNAdetector!**
 
 
 
