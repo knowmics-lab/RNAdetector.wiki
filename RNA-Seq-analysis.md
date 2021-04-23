@@ -5,7 +5,7 @@ To start the analysis, click **Run Analysis** on the dashboard and then **RNA-se
 
 1. **Choose type**. Here users have to indicate the *sample Code*, the *Analysis Name*, the *Input Type* (FASTQ, BAM, SAM), *sequencing strategy* (paired-end or single-end), and the *Number of threads* to be used for the analysis. *Sample code* is used for further analyses such as the Differential Expression Analysis. Specifically, It identifies the sample during the analysis, therefore, it should be a string without any spaces (only letters, numbers, and dashes). Click **Next** to proceed with the next step.
 
-<img src="screen/RNAseq_1.png" width="800" hight="600" hspace="60">
+<img src="screen/RNAseq_1.png" width="800" hight="600" hspace="30">
 
 2. **Set pipeline preferences**. Accordingly with the type of the input files, here users can choose which steps will be included in the analysis such as *trimming*, *BAM/SAM to FASTQ conversion*, *alignment*, and *quantification*. If trimming is enabled, it is possible to indicate the minimum PHRED quality and the minimum reads length for the reads quality filtering. For the alignment step users can choose among ***Salmon***, ***STAR***, and ***HISAT 2***, while for the quantification ***FeatureCounts***, ***HTseq***, and ***Salmon*** are available. Once everything has been set, click **Next** to proceed with the next step.
 
