@@ -123,7 +123,7 @@ The `APP_KEY` variable is fundamental for the session encryption. You can genera
 $ kubectl apply -f 01-mysql-volume.yml && kubectl create -f 02-mysql-container.yml && kubectl create -f 03-mysql-service.yml 
 ```
 You can verify that the server is running by using the `kubectl get pods` command.
-If the pod is being created, you will see an output similar to this:
+If the pod is going to be created, you will see an output similar to this:
 ```console
 $ kubectl get pods
 NAME                    READY   STATUS              RESTARTS   AGE
@@ -140,8 +140,8 @@ mysql-b69697994-w8jhc   1/1     Running   0          28s
 ```console
 $ kubectl apply -f 04-rnadetector-volume.yml && kubectl create -f 05-rnadetector-container.yml 
 ```
-You can verify that the server is running by using the `kubectl get pods` command.
-If the pod is being created, you will see an output similar to this:
+You can verify that the server is running with the following `kubectl get pods` command.
+If the pod is going to be created, you will see an output similar to this:
 ```console
 $ kubectl get pods
 NAME                          READY   STATUS              RESTARTS   AGE
@@ -177,7 +177,7 @@ kubernetes    ClusterIP      10.8.0.1      <none>          443/TCP        32m
 mysql         ClusterIP      10.8.13.157   <none>          3306/TCP       19m
 rnadetector   LoadBalancer   10.8.13.65    35.188.21.199   80:31732/TCP   48s
 ```
-In this example, you will connect using the hostname **35.188.21.199** and the port **80**.
+In this example, you will connect by using the hostname **35.188.21.199** and the port **80**.
 
 10. To conclude the server setup, you can follow the procedure detailed in the section **Setting up RNAdetector server** at the bottom of this page.
 
