@@ -46,7 +46,7 @@ If users want to analyze additional ncRNAs classes or mRNAs of additional specie
 
 **Note:** The GTF files of all organisms whose genome has been sequenced can be found on [Ensembl](http://www.ensembl.org/info/data/ftp/index.html). Other databases can also be used to download the GTF files of specific classes of ncRNAs.
 
-<img src="screen/annotations.png" width="600" hight="400" hspace="120">
+<img src="screen/add_ann_new.png" width="600" hight="400" hspace="120">
 
 1. **Choose a name**. Write a name for the new annotation file. It has to contain only letters, numbers, and dashes.
 
