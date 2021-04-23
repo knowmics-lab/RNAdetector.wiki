@@ -17,7 +17,8 @@ To start the analysis, click **Run Analysis** on the dashboard and then **RNA-se
 - FeatureCounts [user guide](https://bioconductor.org/packages/release/bioc/vignettes/Rsubread/inst/doc/SubreadUsersGuide.pdf)
 - HTseq-count [user guide](https://htseq.readthedocs.io/en/master/count.html)
 
-<img src="screen/RNAseq_4.png" width="800" hight="600" hspace="30">
+<img src="screen/RNAseq_2a_new.png" width="800" hight="600" hspace="30">
+<img src="screen/RNAseq_2b_new.png" width="800" hight="600" hspace="30">
 
 3. **Select references**. If ***STAR*** or ***HISAT 2*** have been selected for the alignment, at this step users have to select the reference indexed genome and genome annotation file while if ***Salmon*** has been selected, the reference indexed transcriptome has to be selected. Reference indexed genomes and transcriptomes can be downloaded from our repository. New ones can be uploaded by using the **Reference Sequences** section available from our dashboard following the step-by-step procedure detailed in the user interface (read [here](https://github.com/alessandrolaferlita/RNAdetector/wiki/Add-reference-and-annotation-files)). Moreover, additional genome annotation files (GTF, BED) can also be uploaded by making use of the **Annotation** section available on our dashboard and following the step-by-step procedure detailed in the user interface (read [here](https://github.com/alessandrolaferlita/RNAdetector/wiki/Add-reference-and-annotation-files)). Once everything has been selected, click **Next** to proceed with the next step.
 
