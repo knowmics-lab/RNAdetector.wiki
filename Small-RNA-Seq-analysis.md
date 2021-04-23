@@ -17,6 +17,7 @@ To start the analysis, click **Run Analysis** on the dashboard and then **SmallR
 - HTseq-count [user guide](https://htseq.readthedocs.io/en/master/count.html)
 
 <img src="screen/smallRNAseq_2a_new.png" width="800" hight="600" hspace="50">
+
 <img src="screen/smallRNAseq_2b_new.png" width="800" hight="600" hspace="50">
 
 3. **Select references**. If ***STAR*** or ***HISAT 2*** have been selected for the alignment, at this step users have to select the reference indexed genome and genome annotation file while if ***Salmon*** has been selected, the reference indexed transcriptome has to be selected. Reference indexed genomes and transcriptomes can be downloaded from our repository. New ones can be uploaded by using the **Reference Sequences** section available from our dashboard and following the step-by-step procedure detailed in the user interface (read [here](https://github.com/alessandrolaferlita/RNAdetector/wiki/Add-reference-and-annotation-files)). Moreover, additional genome annotation files (GTF, BED) can also be uploaded by using the **Annotation** section available on our dashboard and following the step-by-step procedure detailed in the user interface (read [here](https://github.com/alessandrolaferlita/RNAdetector/wiki/Add-reference-and-annotation-files)). Once everything has been selected, click **Next** to proceed with the next step.
@@ -27,4 +28,5 @@ To start the analysis, click **Run Analysis** on the dashboard and then **SmallR
 
 <img src="screen/sample_info.png" width="400" hight="200" hspace="220">
 <img src="screen/smallRNAseq_9_new.png" width="800" hight="600" hspace="50">
+
 <img src="screen/smallRNAseq_9.png" width="800" hight="600" hspace="50">
