@@ -23,6 +23,8 @@ On the other hand, users can upload additional genomes/transcriptomes from their
 
 If users want to analyze additional species, they can do it by uploading their genomes/transcriptomes in FASTA format. FASTA genomes of many organisms can be download from [ENSEMBL](https://www.ensembl.org/info/data/ftp/index.html) or [UCSC Genome Browser](https://hgdownload.soe.ucsc.edu/downloads.html) databases. FASTA genomes \ transcriptome can then be uploaded from the **Reference Sequences** section of our dashboard by clicking the icon **_Add_** in the upper right section of the user interface and follow the step-by-step procedure detailed in the user interface (see the example figures below).
 
+<img src="screen/add_ref_new.png" width="600" hight="400" hspace="120">
+
 1. **Choose a name**. Write the name of the reference organism. It must contain only letters, numbers, and dashes.
 
 <img src="screen/add_ref_1.png" width="600" hight="400" hspace="120">
