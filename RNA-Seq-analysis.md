@@ -5,7 +5,7 @@ To start the analysis, click **Run Analysis** on the dashboard and then **RNA-se
 
 1. **Choose type**. Here users have to indicate the *sample Code*, the *Analysis Name*, the *Input Type* (FASTQ, BAM, SAM), *sequencing strategy* (paired-end or single-end), and the *Number of threads* to be used for the analysis. *Sample code* is used for further analyses such as the Differential Expression Analysis. Specifically, It identifies the sample during the analysis, therefore, it should be a string without any spaces (only letters, numbers, and dashes). Click **Next** to proceed with the next step.
 
-<img src="screen/RNAseq_1.png" width="600" hight="400" hspace="120">
+<img src="screen/RNAseq_1.png" width="800" hight="600" hspace="30">
 
 2. **Set pipeline preferences**. Accordingly with the type of the input files, here users can choose which steps will be included in the analysis such as *trimming*, *BAM/SAM to FASTQ conversion*, *alignment*, and *quantification*. If trimming is enabled, it is possible to indicate the minimum PHRED quality and the minimum reads length for the reads quality filtering. For the alignment step users can choose among ***Salmon***, ***STAR***, and ***HISAT 2***, while for the quantification ***FeatureCounts***, ***HTseq***, and ***Salmon*** are available. Once everything has been set, click **Next** to proceed with the next step.
 
@@ -17,7 +17,8 @@ To start the analysis, click **Run Analysis** on the dashboard and then **RNA-se
 - FeatureCounts [user guide](https://bioconductor.org/packages/release/bioc/vignettes/Rsubread/inst/doc/SubreadUsersGuide.pdf)
 - HTseq-count [user guide](https://htseq.readthedocs.io/en/master/count.html)
 
-<img src="screen/RNAseq_4.png" width="600" hight="400" hspace="120">
+<img src="screen/RNAseq_2a_new.png" width="800" hight="600" hspace="30">
+<img src="screen/RNAseq_2b_new.png" width="800" hight="600" hspace="30">
 
 3. **Select references**. If ***STAR*** or ***HISAT 2*** have been selected for the alignment, at this step users have to select the reference indexed genome and genome annotation file while if ***Salmon*** has been selected, the reference indexed transcriptome has to be selected. Reference indexed genomes and transcriptomes can be downloaded from our repository. New ones can be uploaded by using the **Reference Sequences** section available from our dashboard following the step-by-step procedure detailed in the user interface (read [here](https://github.com/alessandrolaferlita/RNAdetector/wiki/Add-reference-and-annotation-files)). Moreover, additional genome annotation files (GTF, BED) can also be uploaded by making use of the **Annotation** section available on our dashboard and following the step-by-step procedure detailed in the user interface (read [here](https://github.com/alessandrolaferlita/RNAdetector/wiki/Add-reference-and-annotation-files)). Once everything has been selected, click **Next** to proceed with the next step.
 
