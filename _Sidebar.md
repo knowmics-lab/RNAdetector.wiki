@@ -9,5 +9,5 @@
     * [Differential expression analysis](./Differential-expression-analysis)
     * [Pathway analysis](./Pathway-analysis)
     * [Final results](./Final-results)
-  * Advanced Guides
+  * Advanced Guidelines
     * [Server or Cloud Deployment](./Installing-RNAdetector-on-the-cloud)
