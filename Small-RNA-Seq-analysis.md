@@ -28,7 +28,4 @@ To start the analysis, click **Run Analysis** on the dashboard and then **SmallR
 
 <img src="screen/sample_info.png" width="400" hight="200" hspace="220">
 <img src="screen/smallRNAseq_9_new.png" width="800" hight="600" hspace="50">
-
-
-
 <img src="screen/smallRNAseq_9.png" width="800" hight="600" hspace="50">
