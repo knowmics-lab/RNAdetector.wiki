@@ -2,7 +2,7 @@
 
 **_RNAdetector_** is a user-friendly software, deployable also as a cloud-based system, for the analysis of mRNAs or ncRNAs from RNA-Seq, small RNA-Seq, and circRNA-Seq data.
 
-<img src="screen/intro_screen.png" width="600" hight="400" hspace="120">
+<img src="screen/intro_screen_new.png" width="800" hight="600" hspace="45">
 
 The software can perform several analyses such as:
 
